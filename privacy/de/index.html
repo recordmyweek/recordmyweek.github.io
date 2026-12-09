@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Datenschutzerklärung von RecordMyWeek</title>
+<style>
+:root {
+  --bg: #f4efe9;
+  --card: #ffffff;
+  --ink: #2b2420;
+  --muted: #7a6c63;
+  --line: #eadfd6;
+  --accent: #d9481c;
+  --accent-soft: #fff1e8;
+  --shadow: 0 18px 50px rgba(80, 42, 20, .10);
+  --radius: 22px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16110e;
+    --card: #221c18;
+    --ink: #f6efe9;
+    --muted: #b5a69c;
+    --line: #3a302a;
+    --accent: #ff8a4c;
+    --accent-soft: #3a261c;
+    --shadow: 0 18px 50px rgba(0, 0, 0, .35);
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(900px 420px at 12% -10%, rgba(255, 162, 46, .28), transparent 60%),
+    radial-gradient(800px 380px at 100% 0%, rgba(233, 68, 29, .16), transparent 55%),
+    var(--bg);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 64px; }
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin-bottom: 18px;
+}
+.brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 650; letter-spacing: -.02em; }
+.brand:hover { text-decoration: none; }
+.appicon {
+  width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+  background: linear-gradient(#FFA22E, #E9441D);
+  box-shadow: 0 6px 16px rgba(233, 68, 29, .28);
+  flex: none;
+}
+.appicon svg { width: 44px; height: 44px; display: block; }
+.langs { display: flex; gap: 6px; }
+.langs a, header a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 36px; height: 30px; padding: 0 10px;
+  border-radius: 999px; background: var(--card); color: var(--muted);
+  border: 1px solid var(--line); font-size: 13px; font-weight: 600; text-transform: uppercase;
+}
+.langs a:hover, header a:hover { color: var(--accent); text-decoration: none; border-color: var(--accent); }
+header { display: flex; justify-content: flex-end; margin: 0 0 14px; }
+header p { margin: 0; display: flex; gap: 6px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 36px 40px 42px;
+}
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.03em; margin: 0 0 8px; }
+h2 { font-size: 20px; letter-spacing: -.02em; margin: 32px 0 10px; }
+p { margin: 0 0 12px; }
+em { color: var(--muted); font-style: normal; font-size: 14px; }
+ul { margin: 8px 0 14px; padding-left: 1.15em; }
+li { margin: 0 0 6px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; background: var(--accent-soft); padding: .1em .35em; border-radius: 6px; }
+.home .card { text-align: left; padding: 40px; }
+.home .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+.home .hero .appicon { width: 72px; height: 72px; border-radius: 18px; }
+.home .hero .appicon svg { width: 72px; height: 72px; }
+.home h1 { margin: 0; }
+.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.links li { margin: 0; }
+.links a {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 18px; border-radius: 14px; background: var(--accent-soft);
+  color: var(--ink); font-weight: 600; border: 1px solid transparent;
+}
+.links a:hover { text-decoration: none; border-color: var(--accent); }
+.links a span { color: var(--accent); font-weight: 700; }
+footer.note { margin-top: 16px; color: var(--muted); font-size: 13px; text-align: center; }
+@media (max-width: 640px) {
+  .card, .home .card { padding: 24px 20px 28px; }
+  h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="/"><span class="appicon" aria-hidden="true"><svg viewBox="0 0 1024 1024" focusable="false"><rect x="192" y="128" width="640" height="768" rx="112" fill="#FFFFFF"/><g fill="#EC4A1E"><rect x="248" y="304" width="48" height="96" rx="24"/><rect x="328" y="256" width="48" height="192" rx="24"/><rect x="408" y="208" width="48" height="288" rx="24"/><rect x="488" y="176" width="48" height="352" rx="24"/><rect x="568" y="224" width="48" height="256" rx="24"/><rect x="648" y="272" width="48" height="160" rx="24"/><rect x="728" y="304" width="48" height="96" rx="24"/></g><g fill="#9C887B"><rect x="256" y="576" width="448" height="64" rx="32"/><rect x="256" y="704" width="256" height="64" rx="32"/></g></svg></span><span>RecordMyWeek</span></a>
+    <header><p><a href="/privacy/" rel="noreferrer">en</a> <a href="/privacy/de/" rel="noreferrer">de</a></p></header>
+  </div>
+  <main class="card">
+<h1>Datenschutzerklärung von RecordMyWeek</h1>
+<p><em>Stand: November 2026 (Version 1.0)</em></p>
+<p>Die App ist auf Englisch; Bedienelemente werden deshalb mit ihrer englischen Bezeichnung genannt.</p>
+<h2>Begriffe in dieser Erklärung</h2>
+<ul>
+<li>«Wir» und «uns» bezeichnen Daniel Dragas, der RecordMyWeek herausgibt;</li>
+<li>«die App» bezeichnet RecordMyWeek für Mac;</li>
+<li>«Verantwortlicher» bezeichnet, wer entscheidet, wozu und wie Personendaten bearbeitet werden;</li>
+<li>«Auftragsbearbeiter» bezeichnet einen Dienst, der Personendaten für einen Verantwortlichen und nur nach dessen Weisungen bearbeitet.</li>
+</ul>
+<h2>Was auf deinem Mac bleibt</h2>
+<p>Aufnahme, Transkription (WhisperKit), Sprechererkennung (FluidAudio) und Stimmerkennung laufen vollständig auf deinem Mac. Audio, Transkripte, Stimmprofile und Einstellungen werden nur auf deinem Mac gespeichert, im Container der App und in Ordnern, die du wählst. Wir erhalten weder deine Aufnahmen noch deine Transkripte oder Stimmprofile.</p>
+<p>Die App nimmt erst auf, wenn du eine Aufnahme startest oder bei einem erkannten Meeting auf «Record» klickst. Sie transkribiert auch Audiodateien, die du in ihren überwachten Ordner legst. Bei jedem Aufnahmestart erinnert dich die App daran, die anderen Personen im Gespräch zu informieren.</p>
+<p>Wenn du einen OpenAI-API-Schlüssel eingibst, wird er im macOS-Schlüsselbund auf diesem Mac gespeichert. Die App führt im Schlüsselbund ausserdem einen Zähler der genutzten Gratisstunden, damit die Gratisstunden nach dem Löschen deiner Daten oder einer Neuinstallation nicht von vorne beginnen. Der Zähler enthält nur die genutzte Zeit.</p>
+<p>Die App schreibt ein Diagnoseprotokoll auf deinem Mac. Es hält technische Ereignisse fest und kann Datei- und App-Namen enthalten. Das Protokoll verlässt deinen Mac nur, wenn du es uns selbst schickst.</p>
+<p>Es gibt kein Konto, keine Analyse, keine Werbung und kein Tracking. Wenn du einen Ordner wählst, den ein Synchronisierungsdienst wie iCloud Drive in die Cloud kopiert, kopiert dieser Dienst, was die App dort speichert.</p>
+<h2>Stimmprofile</h2>
+<p>Die Stimmerkennung ist ausgeschaltet, bis du sie unter Settings → Voices einschaltest. Ein Stimmprofil ist ein numerisches Stimmmuster, mit dem die App eine Person in späteren Aufnahmen wiedererkennt. Weil es dazu dient, Personen zu erkennen, ist ein Stimmprofil ein biometrisches Datum. Die Stimmerkennung beruht auf deiner ausdrücklichen Einwilligung: Du schaltest sie selbst ein und kannst sie jederzeit ausschalten.</p>
+<p>Solange die Stimmerkennung eingeschaltet ist:</p>
+<ul>
+<li>speichert die App ein Stimmprofil, wenn du einem Sprecher einen Namen gibst;</li>
+<li>behält jedes Transkript numerische Stimmdaten seiner Sprecher, damit ein später vergebener Name das Stimmprofil anlernen kann;</li>
+<li>wird jeder Sprecher in einer neuen Aufnahme mit deinen gespeicherten Stimmprofilen verglichen, auch Personen, denen du keinen Namen gegeben hast.</li>
+</ul>
+<p>Ein Stimmprofil behält einige Stimmproben aus jedem Meeting, in dem du die Person benannt hast; wenn du diesen Sprecher umbenennst, wird entfernt, was dieses Meeting ihm beigebracht hat. Sobald du dich selbst benannt hast, lernt dein eigenes Stimmprofil auch aus Meetings, in denen die App dich über dein Mikrofon erkannt hat; auch das wird beim Umbenennen dieses Sprechers entfernt.</p>
+<p>Stimmprofile und Stimmdaten werden nur auf deinem Mac erstellt, gespeichert und verglichen. Sie werden nicht mit deinen anderen Geräten synchronisiert, nie an OpenAI gesendet, und wir haben keinen Zugriff darauf.</p>
+<p>Sie bleiben gespeichert, bis du sie unter Settings → Voices löschst: einzeln pro Person, wobei auch die Stimmdaten der Sprecher mit diesem Namen in deinen Transkripten entfernt werden, oder alle auf einmal. Wenn du ein Transkript löschst, bleiben seine Stimmprofile erhalten. Das Ausschalten der Stimmerkennung beendet Erkennung und Lernen und entfernt die in Transkripten gespeicherten Stimmdaten; gespeicherte Stimmprofile bleiben, bis du sie löschst.</p>
+<p>Bevor du ein Stimmprofil einer anderen Person speicherst, hol ihre ausdrückliche Einwilligung ein, wo das Gesetz es verlangt. Wenn dich jemand bittet, sein Stimmprofil zu löschen, lösche diese Person unter Settings → Voices. Bei Fragen zu Stimmprofilen oder zu deinen Rechten schreib an die E-Mail-Adresse unter Kontakt.</p>
+<h2>Optionale Zusammenfassungen mit OpenAI</h2>
+<p>Transkripttext wird nur an OpenAI gesendet, wenn du alle drei Schritte machst:</p>
+<ul>
+<li>du wählst OpenAI als KI-Anbieter;</li>
+<li>du stimmst dem Einwilligungsdialog zu;</li>
+<li>du gibst deinen eigenen OpenAI-API-Schlüssel ein.</li>
+</ul>
+<p>Dann sendet die App Transkripttext (einschliesslich Sprechernamen und Meetingtiteln) von deinem Mac an OpenAI unter <code>api.openai.com</code>, um Zusammenfassungen, Aufgaben und Vorschläge für Sprechernamen zu erstellen. Für eine Tageszusammenfassung werden die Titel und Zusammenfassungen der Transkripte dieses Tages gesendet. Wenn du «Reanalyze All» (alle neu analysieren) wählst, werden auch Transkripte gesendet, die noch keine Zusammenfassung haben. Audio und Stimmprofile werden nie gesendet.</p>
+<p>Wir erhalten diesen Text nicht. Weil du deinen eigenen API-Schlüssel verwendest, bist du Kunde von OpenAI, und OpenAI bearbeitet den Text für dich als Auftragsbearbeiter gemäss <a href="https://openai.com/policies/data-processing-addendum/" rel="noreferrer">seinem Data Processing Addendum</a>. OpenAI gibt an, seine Modelle nicht mit diesem Text zu trainieren, sofern du nicht zustimmst, und ihn bis zu 30 Tage zur Missbrauchserkennung aufzubewahren.</p>
+<p>Du kannst jederzeit unter Settings → Processing zur Verarbeitung auf dem Gerät zurückwechseln. Zusammenfassungen mit Apple Intelligence laufen auf deinem Mac.</p>
+<h2>Gesprächskennzahlen und Sprechhinweise</h2>
+<p>Aus dem Audio misst die App, wie das Gespräch verlaufen ist: Redezeit, Wortwechsel, Unterbrechungen und Pausen.</p>
+<p>Sie hält auch fest, wie etwas im Vergleich zur üblichen Sprechweise dieser Person gesagt wurde, zum Beispiel «lauter als sonst» oder «2 s Pause davor».</p>
+<p>Das sind Messwerte und sachliche Beschreibungen. Sie sind nie eine Bewertung der Gefühle einer Person. Sie werden mit dem Transkript auf deinem Mac gespeichert.</p>
+<h2>Meeting-Fenster-Einblicke (optional)</h2>
+<p>Diese Funktion ist standardmässig ausgeschaltet. Wenn du sie einschaltest, betrachtet die App während einer Meeting-Aufnahme das Meeting-Fenster. Das Fenster wird automatisch gefunden, wenn du die Bildschirmaufnahme erlaubt hast; andernfalls wählst du es aus.</p>
+<p>Aus dem Fenster liest die App:</p>
+<ul>
+<li>die Namen, die in den Videokacheln angezeigt werden;</li>
+<li>sichtbare Signale wie Lächeln, Stirnrunzeln, Wegschauen oder Nicken.</li>
+</ul>
+<p>So werden diese Informationen behandelt:</p>
+<ul>
+<li>Bilder werden auf deinem Mac analysiert und sofort verworfen.</li>
+<li>Es werden keine Videos oder Bilder gespeichert.</li>
+<li>Gesichter werden weder identifiziert noch mit jemandem verglichen.</li>
+<li>Anderer Text auf dem Bildschirm (Chat, geteilte Dokumente) wird nicht behalten.</li>
+<li>Die Namen und Beschreibungen der Signale werden mit dem Transkript gespeichert.</li>
+</ul>
+<h2>Kalender</h2>
+<p>Der Kalenderabgleich ist standardmässig ausgeschaltet. Wenn du ihn einschaltest, liest die App Titel, Zeit und Namen der Teilnehmenden von Terminen, die sich mit einer Aufnahme überschneiden. Sie verwendet sie, um das Transkript zu betiteln und Sprechernamen vorzuschlagen, und speichert den Termintitel und die Namen der Teilnehmenden mit dem Transkript.</p>
+<p>Kalenderdaten bleiben auf deinem Mac. Die einzige Ausnahme: Wenn du auch die Zusammenfassungen mit OpenAI eingeschaltet hast, sind der Meetingtitel und die Sprechernamen im Transkript, die aus dem Kalender stammen können, Teil des Textes, der an OpenAI gesendet wird.</p>
+<h2>Netzwerkverbindungen</h2>
+<p>RecordMyWeek verbindet sich mit:</p>
+<ul>
+<li>Hugging Face (<code>huggingface.co</code> und dessen Download-Servern), um Sprachmodelle herunterzuladen und zu prüfen, ob sie aktuell sind. Das geschieht, wenn du ein Modell herunterlädst und wenn die App ein Modell für die Transkription lädt.</li>
+<li>Apples App Store, über macOS, um beim Start der App sowie beim Kaufen oder Wiederherstellen deine Käufe zu prüfen.</li>
+<li>OpenAI (<code>api.openai.com</code>), nur wenn du die Zusammenfassungen mit OpenAI wie oben beschrieben eingeschaltet hast.</li>
+</ul>
+<p>Hugging Face und Apple sehen deine IP-Adresse und welche Dateien oder Produkte angefragt werden, wie bei jedem Download. Es werden keine Aufnahmen, Transkripte oder Stimmprofile an sie gesendet. Die App enthält keinen Code für Analyse, Werbung oder Absturzberichte.</p>
+<h2>Käufe</h2>
+<p>Apple wickelt alle Käufe und Zahlungen ab. Wir erhalten von Apple Verkaufsberichte, die dich nicht namentlich nennen. Die App fügt deinen Käufen eine Zufallszahl hinzu, die einmal pro Installation erzeugt wird, damit sie dieser Installation zugeordnet werden können; die Zahl enthält keine Angaben über dich.</p>
+<h2>Aufnahmen anderer Personen</h2>
+<p>RecordMyWeek zeigt den anderen Personen in einem Gespräch nichts an. Der Aufnahmehinweis erscheint nur auf deinem Mac.</p>
+<p>Du bist dafür verantwortlich, die Teilnehmenden darüber zu informieren, dass du aufnimmst, und ihre Einwilligung einzuholen, wo das Gesetz es verlangt. In der Schweiz und in vielen anderen Ländern kann es strafbar sein, ein nichtöffentliches Gespräch ohne Einwilligung der Beteiligten aufzunehmen. Wenn du Meeting-Fenster-Einblicke verwendest, sag ihnen auch, dass ihre sichtbaren Reaktionen festgehalten werden. Wenn die Stimmerkennung eingeschaltet ist, sag ihnen auch, dass die App ihre Stimme erkennen und ein Stimmprofil davon speichern kann.</p>
+<h2>Daten löschen</h2>
+<p>Du kannst löschen:</p>
+<ul>
+<li>einzelne Transkripte, im Fenster «Transcripts»;</li>
+<li>Stimmprofile, unter Settings → Voices;</li>
+<li>die Daten der App, mit Settings → General → Delete All Data, oder die App von derselben Stelle deinstallieren.</li>
+</ul>
+<p>«Delete All Data» entfernt Stimmprofile und Stimmdaten, Verhaltensdaten, heruntergeladene Sprachmodelle, Protokolle, den Wiedergabe-Cache und deinen OpenAI-API-Schlüssel. Es setzt die Einstellungen zurück, ausser den Orten der Ordner Watch, Export und Recording, und schaltet den Start bei der Anmeldung aus. Transkripte und Zusammenfassungen, Aufnahmen (einschliesslich ihrer Capture- und Channel-Dateien) und Markdown, das du bereits exportiert hast, bleiben. Der Zähler der Gratisstunden bleibt im Schlüsselbund, damit die Gratisstunden nicht von vorne beginnen. Ein Kauf bleibt mit deinem Apple-Konto verbunden und kann wiederhergestellt werden.</p>
+<p>«Uninstall RecordMyWeek» entfernt dieselben Daten und lässt dieselben Daten stehen. Ziehe die App in den Papierkorb, um das Programm zu entfernen. Die App kann die Datenschutz-Berechtigungen von macOS nicht zurücksetzen. Damit macOS erneut fragt, verwende tccutil reset Microphone com.recordmyweek.app, oder denselben Befehl mit AudioCapture, Calendar, ScreenCapture oder All.</p>
+<h2>Wohin Daten gehen</h2>
+<p>Wir sind in der Schweiz. Die Daten, die wir erhalten, werden von zwei Diensten bearbeitet:</p>
+<ul>
+<li>unsere Website wird von GitHub, Inc. in den USA gehostet, das unter dem Swiss-US Data Privacy Framework zertifiziert ist;</li>
+<li>unsere Support-Mails empfangen wir über ein kostenloses Gmail-Konto; Google Ireland Limited in Irland stellt es als eigener Verantwortlicher nach seiner eigenen Datenschutzerklärung bereit, und Google kann sie auch in den USA bearbeiten, wo Google LLC unter dem Swiss-US Data Privacy Framework zertifiziert ist. Wenn wir die Support-Mails zu Google Workspace verlegen, bearbeitet Google sie für uns als Auftragsbearbeiter, und wir passen diese Erklärung an.</li>
+</ul>
+<p>Dein Mac kontaktiert die folgenden Dienste selbst, und jeder ist ein eigener Verantwortlicher nach seiner eigenen Datenschutzerklärung:</p>
+<ul>
+<li>Apple, in Irland und den USA, das Standardvertragsklauseln verwendet;</li>
+<li>Hugging Face, in den USA, dessen Datenschutzerklärung angibt, dass seine Server dort stehen.</li>
+</ul>
+<p>Wenn du die Zusammenfassungen mit OpenAI eingeschaltet hast, kontaktiert dein Mac mit deinem eigenen API-Schlüssel auch OpenAI. Für den Transkripttext ist OpenAI dein Auftragsbearbeiter, nicht unserer. Wenn du im EWR oder in der Schweiz bist, ist dein Vertragspartner OpenAI Ireland Limited in Irland; OpenAI kann den Text auch in den USA bearbeiten und verwendet dafür Standardvertragsklauseln. Für dein OpenAI-Konto und deine Abrechnungsdaten ist OpenAI ein eigener Verantwortlicher nach seiner eigenen Datenschutzerklärung.</p>
+<h2>Wer verantwortlich ist</h2>
+<p>RecordMyWeek arbeitet auf deinem Mac. Wir erhalten weder deine Aufnahmen, Transkripte, Stimmprofile oder Kalenderdaten noch den Text, den du mit deinem eigenen API-Schlüssel an OpenAI sendest. Du entscheidest, was du aufnimmst, wen die App erkennen lernt und ob Transkripte an OpenAI gehen; wo das Datenschutzrecht auf deine Aufnahmen anwendbar ist, bist du dafür verantwortlich.</p>
+<p>Daniel Dragas ist nur für die Personendaten verantwortlich (Verantwortlicher), die wir tatsächlich erhalten:</p>
+<ul>
+<li>Nachrichten, die du an den Support sendest, um deine Frage zu beantworten, aufbewahrt bis zur Beantwortung und höchstens 12 Monate;</li>
+<li>die Serverprotokolle unserer Website, die unser Host (GitHub) aus Sicherheitsgründen nach seinen eigenen Aufbewahrungsregeln speichert, einschliesslich deiner IP-Adresse;</li>
+<li>die Verkaufsberichte, die Apple uns gibt, und, wenn du in macOS das Teilen von Analysedaten mit App-Entwicklern gewählt hast, die Absturz- und Nutzungsberichte, die Apple in einer Form bereitstellt, die dich nicht identifiziert, aufbewahrt so lange, wie es das Buchführungsrecht verlangt.</li>
+</ul>
+<p>Wo die DSGVO gilt, ist die Rechtsgrundlage für die Beantwortung von Support-Nachrichten Art. 6 Abs. 1 lit. b DSGVO, wenn sie deinen Kauf oder deine Nutzung der App betreffen, und sonst unser berechtigtes Interesse, dir zu antworten (Art. 6 Abs. 1 lit. f DSGVO). Die Rechtsgrundlage für die Website-Protokolle und die Berichte von Apple ist unser berechtigtes Interesse am Betrieb, an der Sicherheit und an der Verbesserung der App und der Website (Art. 6 Abs. 1 lit. f DSGVO).</p>
+<p>Du musst uns keine Personendaten geben; ohne Nachricht können wir dir nicht antworten. Wir treffen keine automatisierten Entscheidungen über dich. Wir bearbeiten selbst keine Stimmprofile.</p>
+<p>Wir haben keinen Vertreter in der EU nach Art. 27 DSGVO bestellt.</p>
+<h2>Deine Rechte</h2>
+<p>Du kannst von uns Auskunft über die Personendaten verlangen, die wir über dich haben, sowie deren Berichtigung, Löschung, Einschränkung oder Herausgabe an dich oder an einen anderen Dienst. Du kannst einer Bearbeitung widersprechen, die auf unserem berechtigten Interesse beruht. Wo du eine Einwilligung gegeben hast, kannst du sie jederzeit widerrufen; das berührt die Bearbeitung vor dem Widerruf nicht. Schreib an die E-Mail-Adresse unter Kontakt.</p>
+<p>In der App widerrufst du eine Wahl, indem du die Funktion ausschaltest: die Stimmerkennung unter Settings → Voices, OpenAI unter Settings → Processing, Kalenderabgleich und Meeting-Fenster-Einblicke unter Settings → General. Die macOS-Berechtigungen kannst du in den Systemeinstellungen unter Datenschutz &amp; Sicherheit widerrufen.</p>
+<p>Du kannst dich beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten (EDÖB) beschweren oder, wenn du in der EU oder im EWR bist, bei der Datenschutzbehörde deines Landes.</p>
+<h2>Änderungen dieser Erklärung</h2>
+<p>Wir passen diese Erklärung an, wenn sich die App oder das Recht ändert. Die aktuelle Fassung findest du in der App und unter <a href="https://recordmyweek.github.io/privacy/de/" rel="noreferrer">https://recordmyweek.github.io/privacy/de/</a>.</p>
+<h2>Kontakt</h2>
+<p>Daniel Dragas</p>
+<p>E-Mail: recordmyweek@gmail.com</p>
+  </main>
+</div>
+</body>
+</html>

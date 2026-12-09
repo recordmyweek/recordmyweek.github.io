@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support für RecordMyWeek</title>
+<style>
+:root {
+  --bg: #f4efe9;
+  --card: #ffffff;
+  --ink: #2b2420;
+  --muted: #7a6c63;
+  --line: #eadfd6;
+  --accent: #d9481c;
+  --accent-soft: #fff1e8;
+  --shadow: 0 18px 50px rgba(80, 42, 20, .10);
+  --radius: 22px;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #16110e;
+    --card: #221c18;
+    --ink: #f6efe9;
+    --muted: #b5a69c;
+    --line: #3a302a;
+    --accent: #ff8a4c;
+    --accent-soft: #3a261c;
+    --shadow: 0 18px 50px rgba(0, 0, 0, .35);
+  }
+}
+* { box-sizing: border-box; }
+html { background: var(--bg); }
+body {
+  margin: 0;
+  color: var(--ink);
+  background:
+    radial-gradient(900px 420px at 12% -10%, rgba(255, 162, 46, .28), transparent 60%),
+    radial-gradient(800px 380px at 100% 0%, rgba(233, 68, 29, .16), transparent 55%),
+    var(--bg);
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", ui-sans-serif, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.wrap { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 36px 0 64px; }
+.top {
+  display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  margin-bottom: 18px;
+}
+.brand { display: flex; align-items: center; gap: 12px; color: var(--ink); font-weight: 650; letter-spacing: -.02em; }
+.brand:hover { text-decoration: none; }
+.appicon {
+  width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center;
+  background: linear-gradient(#FFA22E, #E9441D);
+  box-shadow: 0 6px 16px rgba(233, 68, 29, .28);
+  flex: none;
+}
+.appicon svg { width: 44px; height: 44px; display: block; }
+.langs { display: flex; gap: 6px; }
+.langs a, header a {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-width: 36px; height: 30px; padding: 0 10px;
+  border-radius: 999px; background: var(--card); color: var(--muted);
+  border: 1px solid var(--line); font-size: 13px; font-weight: 600; text-transform: uppercase;
+}
+.langs a:hover, header a:hover { color: var(--accent); text-decoration: none; border-color: var(--accent); }
+header { display: flex; justify-content: flex-end; margin: 0 0 14px; }
+header p { margin: 0; display: flex; gap: 6px; }
+.card {
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 36px 40px 42px;
+}
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -.03em; margin: 0 0 8px; }
+h2 { font-size: 20px; letter-spacing: -.02em; margin: 32px 0 10px; }
+p { margin: 0 0 12px; }
+em { color: var(--muted); font-style: normal; font-size: 14px; }
+ul { margin: 8px 0 14px; padding-left: 1.15em; }
+li { margin: 0 0 6px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .9em; background: var(--accent-soft); padding: .1em .35em; border-radius: 6px; }
+.home .card { text-align: left; padding: 40px; }
+.home .hero { display: flex; align-items: center; gap: 18px; margin-bottom: 28px; }
+.home .hero .appicon { width: 72px; height: 72px; border-radius: 18px; }
+.home .hero .appicon svg { width: 72px; height: 72px; }
+.home h1 { margin: 0; }
+.links { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+.links li { margin: 0; }
+.links a {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 18px; border-radius: 14px; background: var(--accent-soft);
+  color: var(--ink); font-weight: 600; border: 1px solid transparent;
+}
+.links a:hover { text-decoration: none; border-color: var(--accent); }
+.links a span { color: var(--accent); font-weight: 700; }
+footer.note { margin-top: 16px; color: var(--muted); font-size: 13px; text-align: center; }
+@media (max-width: 640px) {
+  .card, .home .card { padding: 24px 20px 28px; }
+  h1 { font-size: 28px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top">
+    <a class="brand" href="/"><span class="appicon" aria-hidden="true"><svg viewBox="0 0 1024 1024" focusable="false"><rect x="192" y="128" width="640" height="768" rx="112" fill="#FFFFFF"/><g fill="#EC4A1E"><rect x="248" y="304" width="48" height="96" rx="24"/><rect x="328" y="256" width="48" height="192" rx="24"/><rect x="408" y="208" width="48" height="288" rx="24"/><rect x="488" y="176" width="48" height="352" rx="24"/><rect x="568" y="224" width="48" height="256" rx="24"/><rect x="648" y="272" width="48" height="160" rx="24"/><rect x="728" y="304" width="48" height="96" rx="24"/></g><g fill="#9C887B"><rect x="256" y="576" width="448" height="64" rx="32"/><rect x="256" y="704" width="256" height="64" rx="32"/></g></svg></span><span>RecordMyWeek</span></a>
+    <header><p><a href="/support/" rel="noreferrer">en</a> <a href="/support/de/" rel="noreferrer">de</a></p></header>
+  </div>
+  <main class="card">
+<h1>Support für RecordMyWeek</h1>
+<p><em>Stand: November 2026 (Version 1.0)</em></p>
+<h2>Kontakt</h2>
+<p>Name: Daniel Dragas</p>
+<p>E-Mail: recordmyweek@gmail.com</p>
+<p>Wir antworten auf Deutsch oder Englisch, in der Regel innert weniger Arbeitstage. Bitte sende keine Aufnahmen, Transkripte oder Stimmprofile. Wenn du ein Diagnoseprotokoll sendest, lies es vorher durch: Es kann Datei- und App-Namen enthalten.</p>
+<h2>Hilfe</h2>
+<ul>
+<li>Mikrofon oder Meeting-Ton werden nicht aufgenommen: Prüfe in den Systemeinstellungen unter Datenschutz &amp; Sicherheit die Einträge Mikrofon sowie Bildschirm- und Systemaudioaufnahme und starte die Aufnahme dann neu.</li>
+<li>Ein Sprachmodell wird nicht heruntergeladen: Prüfe deine Internetverbindung; die App lädt Modelle von Hugging Face.</li>
+<li>Ein Kauf fehlt: Öffne in der App die Kaufansicht und wähle «Restore Previous Purchase».</li>
+<li>Namen aus dem Kalender erscheinen nicht: Schalte unter Settings → General «Match Recordings to Calendar Events» ein und erlaube den Kalenderzugriff.</li>
+</ul>
+<p>Um ein Problem zu melden, verwende «Copy Diagnostics» unter Settings → About und füge den Text in deine E-Mail ein.</p>
+<h2>Daten löschen</h2>
+<p>Die App speichert deine Daten auf deinem Mac, nicht bei uns.</p>
+<ul>
+<li>Lösche ein einzelnes Transkript im Fenster «Transcripts».</li>
+<li>Lösche ein oder alle Stimmprofile unter Settings → Voices.</li>
+<li>Lösche die Daten der App mit Settings → General → Delete All Data. Das entfernt Stimmprofile und Stimmdaten, Verhaltensdaten, heruntergeladene Sprachmodelle, Protokolle, den Wiedergabe-Cache und deinen OpenAI-API-Schlüssel. Es setzt die Einstellungen zurück, ausser den Orten der Ordner Watch, Export und Recording, und schaltet den Start bei der Anmeldung aus. Transkripte, Zusammenfassungen, Aufnahmen und Markdown, das du bereits exportiert hast, bleiben. Der Zähler der Gratisstunden bleibt im Schlüsselbund, damit die Gratisstunden nicht von vorne beginnen. Ein Kauf bleibt mit deinem Apple-Konto verbunden.</li>
+<li>Deinstalliere über Settings → General oder Settings → About. Das entfernt dieselben Daten und lässt dieselben Daten stehen. Wähle dann Show in Finder: RecordMyWeek beendet sich, und der Finder markiert die App, damit du sie in den Papierkorb ziehen kannst. Liegt die App schon im Papierkorb, öffne das Terminal und führe <code>bash ~/.Trash/RecordMyWeek.app/Contents/Resources/uninstall.sh</code> aus; das Skript folgt denselben Regeln. Die App kann die Datenschutz-Berechtigungen von macOS nicht zurücksetzen. Damit macOS erneut fragt, führe <code>tccutil reset Microphone com.recordmyweek.app</code> aus, oder denselben Befehl mit <code>AudioCapture</code>, <code>Calendar</code>, <code>ScreenCapture</code> oder <code>All</code>.</li>
+</ul>
+<p>Um Nachrichten zu löschen, die du an den Support gesendet hast, schreib an recordmyweek@gmail.com.</p>
+<h2>Aufnahmen und Einwilligung</h2>
+<p>Die App zeigt einen Aufnahmehinweis nur auf deinem Mac. Die anderen Personen im Gespräch werden nicht informiert. Bei jedem Aufnahmestart erinnert dich die App daran, sie zu informieren.</p>
+<p>Sag allen, dass du aufnimmst, und hol ihre Einwilligung ein, wo das Gesetz es verlangt. In der Schweiz und in vielen anderen Ländern kann es strafbar sein, ein nichtöffentliches Gespräch ohne Einwilligung der Beteiligten aufzunehmen. Wenn die Stimmerkennung oder die Meeting-Fenster-Einblicke eingeschaltet sind, sag ihnen auch, dass Stimmen erkannt und sichtbare Reaktionen festgehalten werden können.</p>
+<h2>Nutzungsbedingungen</h2>
+<p>Für RecordMyWeek gilt der <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" rel="noreferrer">Standard-Endbenutzer-Lizenzvertrag von Apple (EULA)</a>. Ergänzend gilt:</p>
+<ul>
+<li>du bist dafür verantwortlich, dass du die Gespräche, die du aufnimmst, aufnehmen und bearbeiten darfst, und für die Einwilligung der Beteiligten;</li>
+<li>wenn du OpenAI verwendest, nutzt du dein eigenes OpenAI-Konto und deinen eigenen API-Schlüssel zu den Bedingungen von OpenAI und bezahlst OpenAI direkt;</li>
+<li>Zusammenfassungen, Aufgaben, Sprechernamen und andere Ergebnisse, die mit KI erstellt werden, können falsch oder unvollständig sein; prüfe sie, bevor du dich darauf verlässt;</li>
+<li>wir haften nur, soweit die Haftung gesetzlich nicht ausgeschlossen werden kann.</li>
+</ul>
+<h2>Datenschutzerklärung</h2>
+<p><a href="/privacy/de/" rel="noreferrer">Datenschutzerklärung</a></p>
+  </main>
+</div>
+</body>
+</html>
